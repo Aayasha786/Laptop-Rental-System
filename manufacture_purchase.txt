@@ -1,0 +1,12 @@
+						Bill
+Date:2023-5-12
+Time:7:41
+Name of costumer:sdd
+
+Customer phone number:234
+
+S.N	Laptop name	Quantity	Unit_Price	Total_Price
+1	HP Pavilion		3		$7000		21000		
+2	Alienware		2		$1978		3956		
+....................................................................................							Total_price=$24956
+						Grand_Total_cost_including_vat=$3244.28

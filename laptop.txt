@@ -1,0 +1,6 @@
+Razer Blade,RazerOnly,$2000,2000,i7 7th Gen,GTX 3060
+HP Pavilion,HP pavilion,$7000,2432,i7 12th Gen,RTX 3060
+XPS Premium,Dell prem,$1976,1500,i5 9th Gen,GTX 3070
+Alienware,Alienware,$1978,2280,i5 9th Gen,GTX 3070
+Swift 7 ,Acer_premium,$900,1200,i5 9th Gen,GTX 3070
+Macbook 16,Apple_pro,$3500,1000,i5 9th Gen,GTX 3070

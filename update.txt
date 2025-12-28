@@ -1,0 +1,10 @@
+				Genereted Bill
+Date:2023-5-12
+Time:11:59
+Name of costumer:as
+Customer phone number:1322
+
+S.N	Laptop name	Quantity	Unit_Price	Total_Price
+1	HP Pavilion		3		$7000		21000		
+....................................................................................								Total_price=$21000
+						Grand_Total_cost=$21050
